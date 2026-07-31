@@ -15,7 +15,7 @@ class PartnerApiClient:
     # client to man-in-the-middle attacks.
     def fetch_partner_data(self, endpoint, params=None):
         url = self.base_url + endpoint
-        response = requests.get(url, params=params, verify=False, timeout=10)
+        response = requests.get(url, params=params, timeout=10)
         return response.json()
 
     def post_payload(self, endpoint, payload):
