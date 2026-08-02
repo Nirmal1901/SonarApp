@@ -1,6 +1,7 @@
 """
 Authentication helper utilities.
 """
+import os
 import hashlib
 import os
 
