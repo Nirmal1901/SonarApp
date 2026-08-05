@@ -9,7 +9,7 @@ class AuthService:
     # BUG 3 (Sonar: S2068 - Hardcoded credentials, CWE-798)
     # A secret/API key should never be hardcoded in source.
     DB_PASSWORD = os.environ["DB_PASSWORD"]
-    JWT_SECRET = "my-static-jwt-signing-key"
+    JWT_SECRET = os.environ.get("JWT_SECRET", "")
 
     def __init__(self):
         self.failed_attempts = {}
